@@ -1,0 +1,26 @@
+.one{
+    weight:50;
+    height: 60;
+    padding: 8px;
+    border: 2px solid transparent;
+    background-color: rgb(18, 18, 2);
+}
+.two{
+    weight:50;
+    height: 100;
+    padding: 2px;
+    border: 2px solid transparent;
+    background-color: rgb(176, 176, 172);
+}
+#heading1{
+    color: black;
+}
+#para1{
+     color: rgb(37, 37, 37);
+}
+.three{
+   text-decoration: none;
+   color: aliceblue;
+   display: inline-block;
+    margin-right: 15px; 
+}
